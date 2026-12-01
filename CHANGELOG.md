@@ -6,6 +6,13 @@ All notable changes to `tilttek/tavern-games` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.1-alpha - 2026-12-01
+
+### Security
+
+- Requires `tilttek/game-engine` 0.1.1-alpha, which no longer shows the log of a finished table whose seed other tables
+  still in play share; earlier versions are no longer accepted.
+
 ## 0.1.0-alpha - 2026-11-27
 
 ### Added
