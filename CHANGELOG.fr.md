@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=b808bca57d3b54abd1a2dcb24d649d196b80878e8d7d7fc8160e126e34988086 -->
+<!-- phil-dev source-sha256=14d1ca4790386bca9230639b060daaf339a8189adad6b7325f32d4dcf1663309 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,14 @@
 Tous les changements notables de `tilttek/tavern-games` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.4-alpha - 2026-12-26
+
+### Sécurité
+
+- Exige `tilttek/card-deck` 0.2.0-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus
+  acceptées.
+- Exige `tilttek/dice` 0.4.0-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus acceptées.
 
 ## 0.1.3-alpha - 2026-12-22
 

@@ -6,6 +6,13 @@ All notable changes to `tilttek/tavern-games` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.4-alpha - 2026-12-26
+
+### Security
+
+- Requires `tilttek/card-deck` 0.2.0-alpha, its latest security release; earlier versions are no longer accepted.
+- Requires `tilttek/dice` 0.4.0-alpha, its latest security release; earlier versions are no longer accepted.
+
 ## 0.1.3-alpha - 2026-12-22
 
 ### Changed
